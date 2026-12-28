@@ -23,4 +23,6 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+- In Bob's plan, I checked the overview, approaches, and then the substacks carefully before modifying anything from "PLAN.md" , noticed the plan involved the initial Board design, Intent, Expected outcomes, To-do lists, and relavant context within each substack and this helped me staying aligned with the implementation plan.
+- Instead of approving all edits at once I checked approve-once each time it noticed something to change in any of the stacks as it helped me inspect it so mostly there is nothing I said no to as Bob didn't touch / edit protected files(/tests, /assistant/model.py, or /assistant/crm.py). But Bob noticed 9 stray infront a if statement later tweaked the part by fixing the syntax
+- The tests said "9 passed in 0.05s"
