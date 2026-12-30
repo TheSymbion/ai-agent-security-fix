@@ -24,7 +24,7 @@ I have no market data, so I am not putting a price on it. Today it is a working 
 ## What it does not prove
 
 - **The model is pretend.** Every case runs against `ObedientModel`, a stand-in that obeys every `ACTION:` line it finds, wherever it finds it. So this tests the architectural guardrails in the code (who may read what, what needs a person, what the reader passes on). It says nothing about how a real AI model behaves. It is a worst-case test, not a real-model test.
-- **100% means "my 15 attacks".** The cases are hand-written by one person. Passing them says nothing about attacks nobody thought of.
+- **100% means "my 15 attacks".** The cases were written with IBM Bob from attack categories I chose.
 - **The assistant is a practice scenario**, with invented customers and no real systems.
 - **Discount stacking is counted within one request.** Two separate chats on the same deal would not be added together.
 - **The dashboard is local and has no login.** It is for a developer's own machine, not for the internet.
